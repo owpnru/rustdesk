@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="16" fill="#111317"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#borderGrad)" stroke-width="2"/>
+  <path d="M12 20 C12 15 16 12 22 12 L28 12 C34 12 38 15 38 20 L38 44 C38 49 34 52 28 52 L22 52 C16 52 12 49 12 44 Z" fill="none" stroke="#ffffff" stroke-width="6"/>
+  <path d="M34 14 L42 50 L52 14" fill="none" stroke="url(#orangeGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9900"/>
+      <stop offset="100%" stop-color="#ff5500"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff9900" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ff5500" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+</svg>
